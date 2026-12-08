@@ -1,8 +1,7 @@
 clc;
 clear;
 format short e;
-% Lab 5 drill: highest-speed gear, no external load (user's intended case).
-% Photo-derived gearing and assumed parameters; motor no-load calibration only.
+
 
 %% Known speeds and photo-derived planetary gearing
 motor_rpm0 = 12800; chuck_rpm0 = 1300; % User-reported no-load readings.
