@@ -13,4 +13,3 @@ Two-mass spring-damper simulation in Simulink/Simscape.
 
 Each comparison varies one parameter while keeping the others at baseline: M1 = 8 kg, M2 = 80 kg, K1 = 50 N/m, K2 = 25 N/m, D = 10 N s/m, F1 = 20 N, and F2 = 10 N. The model uses zero initial displacement and velocity and a 600 s simulation interval.
 
-[Reference model](https://github.com/nfrank685/ME-RBE4322/blob/019a1769f32fd1d92a372dfe03fa0d3a9ed3861a/Lab6pt2.slx). AI assistance: Codex helped build and verify the model, generate the parameter comparisons, and organize the files.
